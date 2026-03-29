@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Godrej Care+ Saathi - Select Service Plan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#93d87c",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed": "#ffd8e7",
+              "outline-variant": "#dbbfc9",
+              "background": "#faf9f4",
+              "on-secondary": "#ffffff",
+              "primary-fixed": "#ffd8e7",
+              "on-tertiary": "#ffffff",
+              "on-error-container": "#93000a",
+              "primary-fixed-dim": "#ffafd3",
+              "outline": "#88717a",
+              "surface-bright": "#faf9f4",
+              "surface-dim": "#dbdad5",
+              "secondary-fixed-dim": "#fdb0d2",
+              "on-secondary-container": "#7c415e",
+              "on-tertiary-fixed-variant": "#125205",
+              "surface-tint": "#a72b74",
+              "primary-container": "#810055",
+              "surface-container-highest": "#e3e3de",
+              "on-tertiary-fixed": "#022100",
+              "inverse-surface": "#30312e",
+              "inverse-primary": "#ffafd3",
+              "tertiary-fixed": "#aef596",
+              "on-primary-container": "#ff85c3",
+              "on-primary": "#ffffff",
+              "on-primary-fixed-variant": "#880a5b",
+              "on-error": "#ffffff",
+              "tertiary-container": "#0b4d00",
+              "surface-container": "#efeee9",
+              "surface-container-low": "#f5f4ef",
+              "on-surface": "#1b1c19",
+              "error-container": "#ffdad6",
+              "primary": "#590039",
+              "on-background": "#1b1c19",
+              "on-secondary-fixed-variant": "#6c3450",
+              "tertiary": "#053400",
+              "error": "#ba1a1a",
+              "secondary-container": "#ffb3d5",
+              "surface-container-high": "#e9e8e3",
+              "inverse-on-surface": "#f2f1ec",
+              "on-secondary-fixed": "#380724",
+              "surface-variant": "#e3e3de",
+              "secondary": "#884b69",
+              "on-primary-fixed": "#3d0026",
+              "on-tertiary-container": "#7cbf66",
+              "surface": "#faf9f4",
+              "on-surface-variant": "#554149"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        background-color: #f2f1ec;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex items-center justify-between px-6 h-16 bg-[#faf9f4]/80 dark:bg-slate-900/80 backdrop-blur-md z-50 shadow-[0_24px_32px_-4px_rgba(27,28,25,0.06)]">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 p-2 rounded-full hover:bg-[#f2f1ec] transition-colors">
+<span class="material-symbols-outlined text-[#810055]">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-extrabold text-[#810055] dark:text-[#ffafd3] tracking-tighter text-lg">Godrej Care+ Saathi</h1>
+</div>
+<div class="flex items-center">
+<button class="active:scale-95 duration-200 p-2 rounded-full hover:bg-[#f2f1ec] transition-colors">
+<span class="material-symbols-outlined text-[#810055]">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-lg mx-auto min-h-screen">
+<!-- Breadcrumb / Badge -->
+<div class="flex mb-6">
+<span class="bg-primary-fixed text-on-primary-fixed-variant text-[10px] font-bold tracking-widest px-3 py-1 rounded-full uppercase">
+                SERVICE SELECTION
+            </span>
+</div>
+<!-- Heading Section -->
+<section class="mb-10">
+<h2 class="font-headline font-extrabold text-3xl text-on-surface leading-tight tracking-tight mb-3">
+                Select Service Plan
+            </h2>
+<p class="text-on-surface-variant text-base leading-relaxed max-w-[90%]">
+                Choose the best coverage option for the customer's Godrej appliance.
+            </p>
+</section>
+<!-- Service Cards Grid -->
+<div class="space-y-6">
+<!-- EW Plan Card (Popular) -->
+<div class="relative group cursor-pointer bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] active:scale-[0.98] transition-all border border-transparent hover:border-outline-variant/30">
+<div class="absolute -top-3 right-6">
+<span class="bg-primary-container text-white text-[10px] font-bold px-4 py-1 rounded-full tracking-wide shadow-lg">
+                        MOST POPULAR
+                    </span>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 bg-primary-fixed-dim rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+<div class="flex-1">
+<h3 class="font-headline font-bold text-xl text-on-surface mb-1">Sell EW Plan</h3>
+<p class="text-on-surface-variant text-sm leading-snug mb-4">
+                            Extend manufacturer warranty for appliances beyond the standard period.
+                        </p>
+<div class="flex items-center text-primary font-bold text-sm tracking-tight group-hover:translate-x-1 transition-transform">
+                            GET STARTED 
+                            <span class="material-symbols-outlined text-base ml-1">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- AMC Plan Card (Selected) -->
+<div class="relative group cursor-pointer bg-secondary-fixed/20 border-2 border-[#810055] rounded-xl p-6 shadow-[0_12px_40px_rgba(129,0,85,0.08)] active:scale-[0.98] transition-all">
+<div class="absolute -top-3 right-6">
+<div class="bg-primary-container text-white text-[10px] font-bold px-4 py-1 rounded-full flex items-center gap-1 shadow-lg">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'wght' 700;">check</span>
+                        SELECTED
+                    </div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 bg-primary text-white rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">build</span>
+</div>
+<div class="flex-1">
+<h3 class="font-headline font-bold text-xl text-on-surface mb-1">Sell AMC Plan</h3>
+<p class="text-on-surface-variant text-sm leading-snug mb-4">
+                            Annual Maintenance Contract for periodic health checkups and repair services.
+                        </p>
+<div class="flex items-center text-primary font-bold text-sm tracking-tight group-hover:translate-x-1 transition-transform">
+                            EXPLORE OPTIONS 
+                            <span class="material-symbols-outlined text-base ml-1">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Info Section -->
+<div class="mt-12 p-6 bg-surface-container-low rounded-xl border-l-4 border-primary/40">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">info</span>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-sm mb-1">Helpful Tip</h4>
+<p class="text-on-surface-variant text-xs leading-relaxed">
+                        Customers with multiple appliances often prefer AMC plans for combined savings on periodic maintenance visits.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Hero Decorative Element -->
+<div class="mt-10 rounded-2xl overflow-hidden h-40 relative group shadow-sm">
+<img alt="Kitchen appliances" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern high-end modular kitchen with premium stainless steel appliances and soft warm ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhVDXj51-3zCHsZU3LR_8EKfvYjUXgV2WsxFEvTLH9XEaRZw1uP3KVpKgRlTJqWmxMHHtp-oNa6yNivrliQOmtErGjBw-StUS4yTBBN5xEeqHHRrcBvBL8ymbDoE4NIIBzqSDp1jyHa4bv5AUh87zgHZ2LzQA_gx2jJExh2U-GXcCs8o0H6HfEjgtj6v0dlNMsORv2si_g55kE33BGsOyCVjYzbtHqhd_JgpHjGDAMebPjYtYFm2vIoUInfVsNxYIhQguESkgEfSXi"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#810055]/60 to-transparent"></div>
+<div class="absolute bottom-4 left-6 text-white">
+<p class="text-xs font-medium opacity-90">Godrej Care Commitment</p>
+<p class="text-lg font-bold">Protecting every home.</p>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#faf9f4]/80 dark:bg-slate-900/80 backdrop-blur-md rounded-t-3xl border-t border-[#dbbfc9]/15 shadow-[0_-4px_24px_rgba(27,28,25,0.04)]">
+<a class="flex flex-col items-center justify-center text-[#554149] dark:text-slate-400 px-4 py-1.5 hover:opacity-80 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[11px] font-medium leading-tight">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#810055] text-white rounded-2xl px-4 py-1.5 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">assignment_turned_in</span>
+<span class="font-['Inter'] text-[11px] font-medium leading-tight">Plan Sold</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#554149] dark:text-slate-400 px-4 py-1.5 hover:opacity-80 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">assessment</span>
+<span class="font-['Inter'] text-[11px] font-medium leading-tight">Reports</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#554149] dark:text-slate-400 px-4 py-1.5 hover:opacity-80 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-['Inter'] text-[11px] font-medium leading-tight">Wallet</span>
+</a>
+</nav>
+</body></html>
